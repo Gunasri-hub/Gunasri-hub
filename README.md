@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="GitHub Banner">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=40&pause=1000&color=000000&center=true&vCenter=true&repeat=true&width=600&lines=Hi+%F0%9F%91%8B,+I'm+Gunasri+M" alt="Typing SVG" />
 </p>
-
-<h1 align="center">Hi 👋 I'm Gunasri M</h1>
 
 <h3 align="center">
 AI & Data Science Student | Machine Learning Enthusiast | Full Stack Developer
@@ -10,10 +8,6 @@ AI & Data Science Student | Machine Learning Enthusiast | Full Stack Developer
 
 <p align="center">
 Passionate about building AI-powered solutions, data-driven applications, and impactful web experiences.
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence;Machine+Learning;Full+Stack+Development;Data+Analytics" />
 </p>
 
 <p align="center">
