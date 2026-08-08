@@ -134,13 +134,7 @@ Passionate about building AI-powered solutions, data-driven applications, and im
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gunasri-hub&show_icons=true&theme=tokyonight" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gunasri-hub&layout=compact&theme=tokyonight" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gunasri-hub&theme=tokyonight" />
@@ -154,8 +148,8 @@ Passionate about building AI-powered solutions, data-driven applications, and im
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/gunasri-murugan-9272b02b9/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/gunasrimurugan">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:mgunasri2022@gmail.com">
